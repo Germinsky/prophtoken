@@ -1,0 +1,30 @@
+{
+  "name": "proph-token-manager",
+  "version": "1.0.0",
+  "description": "PROPH Token interaction tools for Base mainnet",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "check-balance": "node src/check-balance.js",
+    "check-supply": "node src/check-supply.js",
+    "stake": "node src/stake.js",
+    "test": "node src/test-connection.js"
+  },
+  "keywords": [
+    "ethereum",
+    "base",
+    "erc20",
+    "token",
+    "proph"
+  ],
+  "author": "Digital Prophets",
+  "license": "MIT",
+  "dependencies": {
+    "ethers": "^6.13.4",
+    "dotenv": "^16.4.7"
+  },
+  "devDependencies": {
+    "eslint": "^9.18.0"
+  }
+}
